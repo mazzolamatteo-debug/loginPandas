@@ -5,7 +5,7 @@ import pandas as pd
 
 app = FastAPI()
 
-df = pd.read_excel("/workspaces/LOGIN_titze/Foglio di lavoro senza nome.xlsx")
+df = pd.read_excel("/workspaces/loginPandas/dati.xlsx")
 
 app.mount("/static", StaticFiles(directory="static"), name="static")
 
@@ -21,3 +21,4 @@ def Controlla(username: str = Form(...), password: str = Form(...)):
         return {"messaggio": 1}
     else:
         return {"messaggio": 0}
+

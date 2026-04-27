@@ -24,4 +24,6 @@ async function loggati() {
     }
 }
 
+
+
 document.getElementById('bottone').addEventListener('click', loggati);
